@@ -23,5 +23,6 @@ function startGame(r = 20, c = 20) {
 	gameOfLife = new makeGame (r, c);
 	gameOfLife.createAndRender();	
 }`
+![Screenshot from 2022-11-03 13-03-01](https://user-images.githubusercontent.com/112777102/199825623-4f4894fa-b6e6-4a38-99e8-98f183c45761.png)
 
-![](https://imgur.com/L8xk20S)
+
